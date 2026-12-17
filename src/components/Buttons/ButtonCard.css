@@ -18,3 +18,21 @@
   color: white;
   background-color: #c92071;
 }
+
+@media (max-width: 768px) {
+  .button-card > button {
+    height: 36px;
+    width: 120px;
+    font-size: 13px;
+    margin-top: 0.5rem;
+    margin-left: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .button-card > button {
+    height: 32px;
+    width: 110px;
+    font-size: 12px;
+  }
+}

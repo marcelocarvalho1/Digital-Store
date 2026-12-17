@@ -91,3 +91,54 @@ hr {
   text-align: center;
   margin: 1rem 0;
 }
+
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+  }
+
+  .container-logo {
+    position: static;
+    left: auto;
+    top: auto;
+    padding: 2rem 1.5rem 0;
+  }
+
+  .text-container {
+    position: static;
+    left: auto;
+    top: auto;
+    width: 100%;
+    padding: 1rem 1.5rem 0;
+  }
+
+  .icons-sociais {
+    position: static;
+    left: auto;
+    top: auto;
+    padding: 1rem 1.5rem;
+  }
+
+  .container-2 {
+    flex-direction: column;
+    margin-top: 1rem;
+    gap: 1.5rem;
+    padding: 0 1.5rem 2rem;
+  }
+
+  .container-2 > div {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  hr {
+    margin: 2rem auto 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container-2 > div {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}

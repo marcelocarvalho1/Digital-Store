@@ -118,3 +118,33 @@
 .icon-facebook:hover {
   transform: scale(0.9);
 }
+
+@media (max-width: 768px) {
+  .section-login {
+    height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .section-login > div {
+    flex-direction: column;
+  }
+
+  .image-sapatos {
+    display: none;
+  }
+
+  .forms-content {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .forms-content {
+    padding: 20px;
+  }
+
+  .form h1 {
+    font-size: 22px;
+  }
+}

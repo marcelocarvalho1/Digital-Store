@@ -158,3 +158,55 @@
 .btn-slide > .botaoNavegacao:hover {
   color: #c92071;
 }
+
+@media (max-width: 1024px) {
+  .caminhoTenis {
+    margin: 0 2rem;
+  }
+
+  .descricaoProduto {
+    margin: 0 2rem;
+  }
+
+  .imagemGrande img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .caminhoTenis {
+    margin: 0 1rem;
+  }
+
+  .descricaoProduto {
+    flex-direction: column;
+    margin: 0 1rem;
+  }
+
+  .imgDescProdRow {
+    flex-direction: column;
+  }
+
+  .imagemGrande img {
+    width: 100%;
+  }
+
+  .tamanhoSapato {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .miniImagens img {
+    width: 70px;
+  }
+
+  .precoProd {
+    font-size: 1.5rem;
+  }
+
+  .tamanhoItem {
+    padding: 0.6rem;
+    font-size: 1rem;
+  }
+}

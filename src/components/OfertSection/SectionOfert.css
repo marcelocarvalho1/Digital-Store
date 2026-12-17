@@ -58,3 +58,72 @@ h2 {
 .lorem-text {
   color: #474747;
 }
+
+@media (max-width: 1024px) {
+  .container-ofert {
+    gap: 4rem;
+    margin-top: 100px;
+  }
+
+  .image-ofert {
+    width: 350px;
+  }
+
+  .conteudo-ofert {
+    width: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container-ofert {
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    padding: 0 1.5rem;
+  }
+
+  .image-ofert {
+    width: 100%;
+    max-width: 400px;
+    height: 320px;
+  }
+
+  .sapato {
+    max-width: 280px;
+    width: 80%;
+  }
+
+  .fundo-sapato {
+    max-width: 300px;
+    width: 85%;
+  }
+
+  .conteudo-ofert {
+    width: 100%;
+    margin-bottom: 0;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-ofert {
+    height: 260px;
+  }
+
+  .sapato {
+    max-width: 220px;
+  }
+
+  .fundo-sapato {
+    max-width: 240px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+}

@@ -84,3 +84,46 @@ header > .cabelhaco > div > a:hover {
 .entrar:hover {
   background-color: #a1195b;
 }
+
+@media (max-width: 768px) {
+  header {
+    height: auto;
+    padding: 1rem;
+  }
+
+  header > .cabelhaco {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 1rem;
+  }
+
+  .search-container {
+    width: 100%;
+    order: 3;
+  }
+
+  .search-container input {
+    height: 48px;
+  }
+
+  header > .cabelhaco > div {
+    gap: 0.6rem;
+  }
+
+  header > .cabelhaco > div > .cadastre {
+    font-size: 14px;
+    width: auto;
+  }
+
+  .entrar {
+    width: auto;
+    padding: 0 1rem;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  header > .cabelhaco > div > .cadastre {
+    display: none;
+  }
+}
